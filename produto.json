@@ -1,0 +1,7 @@
+{
+  "nome": "Chat Tribo",
+  "versao": "0.1.0",
+  "categoria": "Sistema",
+  "descricao": "Conversa por texto e voz no Tribo.",
+  "licenca": "BSD-2-Clause"
+}

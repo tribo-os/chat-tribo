@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "uuid": "f52ad22f-99aa-4c2f-8925-fe9708d228cc",
+  "id": "tribo-os--f52ad22f99aa4c2f8925fe9708d228cc",
+  "nome": "Chat Tribo",
+  "versao": "0.1.0",
+  "categoria": "Sistema",
+  "descricao": "Conversa por texto e voz no Tribo.",
+  "licenca": "BSD-2-Clause",
+  "entrada": "index.html",
+  "modulo": null,
+  "servicos": [
+    "chat.tribo"
+  ],
+  "dependencias": [],
+  "permissoes": [],
+  "tipo": "web"
+}
